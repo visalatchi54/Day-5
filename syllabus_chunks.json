@@ -1,0 +1,66 @@
+[
+  {
+    "chunk_id": 1,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 0,
+    "end_char": 500,
+    "text": "M.Sc. COMPUTER SCIENCE - 13 1 25PCS1ES01A Discipline Specific Elective - 1: Cloud Computing 4 3 Course Objectives To Identify the technical foundations of cloud systems architectures To Analyze the problems and solutions to cloud application problems To Apply principles of best practice in cloud application design and management. To Understand different various Avenues for Cloud Computing and Virtualization. To Define technical challenges for cloud applications and assess their importance UNIT I"
+  },
+  {
+    "chunk_id": 2,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 400,
+    "end_char": 900,
+    "text": "ualization. To Define technical challenges for cloud applications and assess their importance UNIT I: Introduction to Cloud Computing (12 Hours) Cloud Computing at a Glance - Historical Developments - Building Cloud Computing Environments - Computing Platforms and Technologies. Virtualization: Introduction - Characteristics of Virtualized Environments - Taxonomy of Virtualization Techniques - Virtualization and Cloud Computing - Pros and Cons of Virtualization - Technology Examples. UNIT-II: Clo"
+  },
+  {
+    "chunk_id": 3,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 800,
+    "end_char": 1300,
+    "text": "ualization and Cloud Computing - Pros and Cons of Virtualization - Technology Examples. UNIT-II: Cloud Computing Architecture (12 Hours) Cloud Reference Model - Types of Clouds - Economics of the Cloud. Cloud Platforms in Industry: Amazon Web Services: Compute Services - Storage Services - Communication Services - Additional Services. Google App Engine: Architecture and Core Concepts - Application Life Cycle - Cost Model. Microsoft Azure: Azure core Concepts - SQL Azure. UNIT III: Data Intensive"
+  },
+  {
+    "chunk_id": 4,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 1200,
+    "end_char": 1700,
+    "text": "Life Cycle - Cost Model. Microsoft Azure: Azure core Concepts - SQL Azure. UNIT III: Data Intensive Computing (12 Hours) Map-Reduce Programming - Characterizing Data-Intensive Computations - Challenges ahead - Historical Perspective - Technologies for Data - Intensive Computing - Programming Platform. Cloud Applications: Scientific Applications - Healthcare - Biology - Geoscience - Business and Consumer Applications: CRM and ERP - Productivity - Social Networking - Media Applications. UNIT IV:"
+  },
+  {
+    "chunk_id": 5,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 1600,
+    "end_char": 2100,
+    "text": "onsumer Applications: CRM and ERP - Productivity - Social Networking - Media Applications. UNIT IV: Advanced Topics in Cloud Computing (12 Hours) Energy Efficiency in Clouds - Market Based Management of Cloud: Market-Oriented Cloud Computing - A Reference Model for MOCC - Technologies and Initiatives supporting MOCC. Federated Clouds / Inter Cloud: Characterization and Definition - Cloud Federation Stack - Aspects of Interest - Technologies for Cloud Federations. UNIT V: Secure Distributed Data"
+  },
+  {
+    "chunk_id": 6,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 2000,
+    "end_char": 2500,
+    "text": "n Stack - Aspects of Interest - Technologies for Cloud Federations. UNIT V: Secure Distributed Data Storage in Cloud Computing (12 Hours) Introduction - Cloud Storage: from LANs TO WANs - Technologies for Data Security in Cloud Computing. Data Security in the Cloud: An Introduction to the Idea of Data Security - The Current State of Data Security in the Cloud - Homo Sapiens and Digital Information - Cloud Computing and Data Security Risk Cloud Computing and Identity - The Cloud, Digital Identity"
+  },
+  {
+    "chunk_id": 7,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 2400,
+    "end_char": 2900,
+    "text": "- Cloud Computing and Data Security Risk Cloud Computing and Identity - The Cloud, Digital Identity, and Data Security - Content Level Security - Pros and Cons. Teaching Methodology PPT, e-Content Videos Assessment Methods Snap Test, MCQ Books for Study: 1. Rajkumar, B., Christian, V., Selvi, S.T. (2013). Mastering Cloud Computing. (1st Reprint). McGraw Hill Education Private Limited Publications. 2. Rajkumar, B., James, B. Andrzej, G. (2011). Cloud Computing; Principles and Paradigms. John Wil"
+  },
+  {
+    "chunk_id": 8,
+    "source": "msc_syllabus.pdf",
+    "page": 1,
+    "start_char": 2800,
+    "end_char": 3295,
+    "text": ". 2. Rajkumar, B., James, B. Andrzej, G. (2011). Cloud Computing; Principles and Paradigms. John Wiley& Sons. Inc. Publications. Books for Reference: 1. Anand, N. (2019). Hand book of Cloud Computing. First Edition. BPB Publication. 2. Surbhi, R. (2021). Cloud Computing Simplified: Explore Application of Cloud, Cloud Deployment Models, Service Models and Mobile Cloud Computing. (1st Ed.). BPB Publications 3. 3. John, R. V. (2020). Cloud Computing Security Foundations and Challenges. (Second"
+  }
+]
